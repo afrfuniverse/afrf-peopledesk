@@ -22,7 +22,8 @@ PeopleDesk is an offline Windows app for personnel records, employment contracts
 
 ## Teasers and tutorials
 
-- Teaser · [English video](media/PeopleDesk-Promo-en.mp4) · [ویدیوی فارسی](media/PeopleDesk-Promo-fa.mp4)
+- Watch the teasers · [English Short](https://www.youtube.com/shorts/k8I2-XgQqOo) · [تیزر فارسی](https://www.youtube.com/shorts/k5QlSPfGSdE)
+- Download the teaser videos · [English MP4](media/PeopleDesk-Promo-en.mp4) · [فایل فارسی](media/PeopleDesk-Promo-fa.mp4)
 - Create a contract and save a PDF · [English](https://youtu.be/QVVPuz76QpE) · [فارسی](https://youtu.be/u0sPiHTyEeI) · [Türkçe](https://youtu.be/74QV1SjIKY8) · [Русский](https://youtu.be/foZLTDzPX5M) · [العربية](https://youtu.be/f3pxaCw2nCw)
 
 ## Screenshots
