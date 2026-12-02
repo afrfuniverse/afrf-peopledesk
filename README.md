@@ -4,9 +4,7 @@
 
 PeopleDesk is an offline Windows app for personnel records, employment contracts, attendance, and payroll preparation.
 
-> **Coming soon · Free on the Microsoft Store**
->
-> **به‌زودی · دانلود رایگان از Microsoft Store**
+[**Get PeopleDesk free on the Microsoft Store**](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [**دانلود رایگان از Microsoft Store**](https://apps.microsoft.com/detail/9NHQNH5TD9F5)
 
 <img src="media/peopledesk-poster.png" alt="AFRF PeopleDesk launch poster" width="420">
 
@@ -19,6 +17,18 @@ PeopleDesk is an offline Windows app for personnel records, employment contracts
 - Keep workspace data on the device and create encrypted backups.
 
 **Interface languages** · English · فارسی · Türkçe · Русский · العربية
+
+## What's new
+
+### 0.6.5 · Base pay and benefits in contracts
+
+- The starter contract includes a pay summary at the bottom of the first page. In a saved template, choose **Add pay summary** to insert the block and move it where you want it.
+- When issuing a contract, select the recorded benefits for the month of issue. PeopleDesk adds them to base pay and shows separate totals for each currency in the review, print preview, and printed contract. Deductions and overtime posted to payroll are excluded.
+
+### 0.6.4 · Employee search and record editing
+
+- Find employees by name or staff number in payroll, attendance, contract, and letter forms. Group selection keeps your choices between searches.
+- Double-click a personnel row to open the profile. Edit or delete eligible records from their lists. Approved payroll and closed years are protected from changes.
 
 ## Teasers and tutorials
 
@@ -36,7 +46,11 @@ Screenshots show the real app with fictional demo records.
 
 ## پشتیبانی و راهنما
 
-پیپل‌دسک برنامه‌ای آفلاین برای مدیریت پرسنل، قراردادها، کارکرد و آماده‌سازی حقوق در ویندوز است. [آموزش فارسی ساخت قرارداد](https://youtu.be/u0sPiHTyEeI) از انتخاب کارمند تا ذخیرهٔ PDF را نشان می‌دهد.
+پیپل‌دسک برنامه‌ای آفلاین برای مدیریت پرسنل، قراردادها، کارکرد و آماده‌سازی حقوق در ویندوز است.
+
+در نسخهٔ **۰٫۶٫۵**، در قالب‌های سفارشی با دکمهٔ **«افزودن کادر جمع حقوق و مزایا»** کادر را به پایین صفحهٔ اول اضافه کن. هنگام صدور، مزایای ثبت‌شدهٔ ماه صدور را انتخاب کن. برنامه جمع حقوق پایه و مزایای انتخاب‌شده را به تفکیک ارز در پیش‌نمایش، چاپ و PDF نمایش می‌دهد.
+
+[دانلود رایگان از استور](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [آموزش فارسی ساخت قرارداد](https://youtu.be/u0sPiHTyEeI)
 
 ## Privacy and support
 
