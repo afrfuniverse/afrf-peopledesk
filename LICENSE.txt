@@ -1,0 +1,9 @@
+AFRF PeopleDesk - Software License and Copyright Notice
+
+Copyright (c) 2026 Alireza Foroughifar. All rights reserved in the original application, documentation, and media authored by the publisher.
+
+Use of the Microsoft Store edition is governed by the terms supplied with that download or, where no separate terms are supplied, by the Microsoft Standard Application License Terms.
+Microsoft Store: https://apps.microsoft.com/detail/9NHQNH5TD9F5
+Standard Application License Terms: https://www.microsoft.com/en-us/servicesagreement
+
+Third-party components are governed by their own licenses. Applicable statutory rights remain in effect.

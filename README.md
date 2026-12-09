@@ -55,3 +55,7 @@ Screenshots show the real app with fictional demo records.
 ## Privacy and support
 
 Read the [Privacy Policy](PRIVACY.md). For app support, [open an issue](https://github.com/afrfuniverse/afrf-peopledesk/issues/new) in this repository using fictional or anonymized examples. Keep employee records, local workspaces, backups, passphrases and recovery codes out of public issues.
+
+## License
+
+See the [copyright notice and Microsoft Store license terms](LICENSE.txt).
