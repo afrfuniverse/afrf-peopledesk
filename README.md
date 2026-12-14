@@ -2,23 +2,51 @@
 
 **Your People. Your Contracts. One Simple Workspace.**
 
-PeopleDesk is an offline Windows app for personnel records, employment contracts, attendance, and payroll preparation.
+Manage personnel records, prepare payroll and print employment contracts on a Windows PC. PeopleDesk works offline and stores your workspace in an encrypted file on your device.
 
-[**Get PeopleDesk free on the Microsoft Store**](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [**دانلود رایگان از Microsoft Store**](https://apps.microsoft.com/detail/9NHQNH5TD9F5)
-
-<img src="media/peopledesk-poster.png" alt="AFRF PeopleDesk launch poster" width="420">
-
-## What you can do
-
-- Keep personnel files and employment history in one workspace.
-- Build reusable contract and letter templates, preview front and back, and print or save to PDF.
-- Track attendance, overtime and benefits, and prepare payroll with your own settings.
-- Review birthdays and workforce statistics, filter reports, and export to Excel.
-- Keep workspace data on the device and create encrypted backups.
+[**Get PeopleDesk free on the Microsoft Store**](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [راهنمای فارسی](#فارسی) · [Tutorials](#teasers-and-tutorials) · [Privacy](PRIVACY.md)
 
 **Interface languages** · English · فارسی · Türkçe · Русский · العربية
 
-## What's new
+## PeopleDesk 0.7.0
+
+Submitted to the Microsoft Store for review on December 14, 2026. The Store may still offer an earlier version. All screenshots below use fictional records.
+
+![Overview with document deadlines, employees on leave, birthdays and workforce charts](media/0.7.0/overview.png)
+
+### Track document renewals
+
+Open **Documents & alerts → Add document**, select an employee and enter the expiry date. Attach a PDF, JPEG or PNG of up to 4 MiB if you need a copy. When you renew a document, archive the previous record and add the replacement.
+
+The dashboard groups active employees’ documents by deadline. Select **Expired**, **Within 7 days**, **8–30 days** or **31–60 days** to open the corresponding list. Reminders appear when you open the dashboard.
+
+### Review leave balances
+
+In **Leave balances**, select an employee and choose **Set allowance**. Enter the annual allowance, minutes per working day and any opening balance in minutes. Daily and hourly leave reduce the balance. Sick leave is tracked separately. You can carry a positive balance forward when closing the matching year.
+
+| Documents and alerts | Leave balances and Excel export |
+| --- | --- |
+| ![Contracts, permits, insurance and passports grouped by expiry status](media/0.7.0/documents.png) | ![Annual allowances, leave used and remaining days by employee](media/0.7.0/leave.png) |
+
+### Explore a personnel file
+
+Select an employee in **Personnel** to open either view.
+
+| Timeline | ID card |
+| --- | --- |
+| Search employment history, pay changes, contracts, letters, documents and leave by keyword or event type. | Add a photo and company logo, choose a colour, then print or save a PNG. The QR code encodes the employee ID. Short printable ASCII IDs also get a barcode. |
+| ![Timeline of a fictional employee’s pay, leave and contract changes](media/0.7.0/timeline.png) | ![Preview of an employee ID card with a QR code and barcode](media/0.7.0/id-card.png) |
+
+## Contracts, payroll and reporting
+
+- Prepare reusable contracts and letters. Preview both sides, then print or save a PDF.
+- Track attendance, overtime, benefits and deductions using your own payroll settings.
+- Filter reports, export to Excel and back up your encrypted workspace.
+
+[View the contract designer](media/contract-designer.png) · [View the earlier dashboard](media/dashboard.png)
+
+<details>
+<summary>Earlier updates · 0.6.5 and 0.6.4</summary>
 
 ### 0.6.5 · Base pay and benefits in contracts
 
@@ -30,27 +58,32 @@ PeopleDesk is an offline Windows app for personnel records, employment contracts
 - Find employees by name or staff number in payroll, attendance, contract, and letter forms. Group selection keeps your choices between searches.
 - Double-click a personnel row to open the profile. Edit or delete eligible records from their lists. Approved payroll and closed years are protected from changes.
 
+</details>
+
 ## Teasers and tutorials
 
 - Watch the teasers · [English Short](https://www.youtube.com/shorts/k8I2-XgQqOo) · [تیزر فارسی](https://www.youtube.com/shorts/k5QlSPfGSdE)
 - Download the teaser videos · [English MP4](media/PeopleDesk-Promo-en.mp4) · [فایل فارسی](media/PeopleDesk-Promo-fa.mp4)
 - Create a contract and save a PDF · [English](https://youtu.be/QVVPuz76QpE) · [فارسی](https://youtu.be/u0sPiHTyEeI) · [Türkçe](https://youtu.be/74QV1SjIKY8) · [Русский](https://youtu.be/foZLTDzPX5M) · [العربية](https://youtu.be/f3pxaCw2nCw)
+- [View the launch poster](media/peopledesk-poster.png)
 
-## Screenshots
+## فارسی
 
-Screenshots show the real app with fictional demo records.
+<div dir="rtl">
 
-| Dashboard | Contract designer |
-| --- | --- |
-| ![PeopleDesk dashboard](media/dashboard.png) | ![PeopleDesk contract designer](media/contract-designer.png) |
+پیپل‌دسک برای مدیریت آفلاین پرونده‌های پرسنلی، کارکرد، حقوق و قراردادها در ویندوز طراحی شده است. نسخهٔ **۰٫۷٫۰** برای بررسی به مایکروسافت ارسال شده و ممکن است استور هنوز نسخهٔ قبلی را ارائه کند.
 
-## پشتیبانی و راهنما
+- **مدارک و یادآورها** — تاریخ انقضای قرارداد، گذرنامه، مجوز اقامت، مجوز کار یا بیمه را ثبت کنید. با باز کردن نمای کلی، مدارک منقضی و مواردی را که در ۶۰ روز آینده نیاز به تمدید دارند می‌بینید. به هر مدرک می‌توانید یک فایل PDF یا تصویر JPEG یا PNG تا ۴ مگابایت پیوست کنید.
+- **ماندهٔ مرخصی** — کارمند را انتخاب کنید و «تعیین سهمیه» را بزنید. مرخصی روزانه و ساعتی از سهمیه کم می‌شود و استعلاجی جداگانه ثبت می‌شود. هنگام بستن همان سال، انتقال ماندهٔ مثبت به سال بعد اختیاری است.
+- **خط زمانی پرسنل و کارت پرسنلی** — در بخش «پرسنل» یک نفر را انتخاب کنید تا سوابقش را جست‌وجو کنید یا با عکس و نشان شرکت برایش کارت بسازید. کارت را می‌توانید چاپ کنید یا به‌صورت PNG ذخیره کنید.
 
-پیپل‌دسک برنامه‌ای آفلاین برای مدیریت پرسنل، قراردادها، کارکرد و آماده‌سازی حقوق در ویندوز است.
+[نمای کلی با تاریخ شمسی](media/0.7.0/overview-fa.png) · [مدارک و یادآورها](media/0.7.0/documents-fa.png) · [ماندهٔ مرخصی](media/0.7.0/leave-fa.png)
 
 در نسخهٔ **۰٫۶٫۵**، در قالب‌های سفارشی با دکمهٔ **«افزودن کادر جمع حقوق و مزایا»** کادر را به پایین صفحهٔ اول اضافه کن. هنگام صدور، مزایای ثبت‌شدهٔ ماه صدور را انتخاب کن. برنامه جمع حقوق پایه و مزایای انتخاب‌شده را به تفکیک ارز در پیش‌نمایش، چاپ و PDF نمایش می‌دهد.
 
 [دانلود رایگان از استور](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [آموزش فارسی ساخت قرارداد](https://youtu.be/u0sPiHTyEeI)
+
+</div>
 
 ## Privacy and support
 
