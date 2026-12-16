@@ -4,7 +4,7 @@
 
 Manage personnel records, prepare payroll and print employment contracts on a Windows PC. PeopleDesk works offline and stores your workspace in an encrypted file on your device.
 
-[**Get PeopleDesk free on the Microsoft Store**](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [راهنمای فارسی](#فارسی) · [Tutorials](#teasers-and-tutorials) · [Privacy](PRIVACY.md)
+[**Get PeopleDesk free on the Microsoft Store**](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [راهنمای فارسی](#فارسی) · [Tutorials](#teasers-and-tutorials) · [Privacy](PRIVACY.md) · [💖 Sponsor my work](https://github.com/sponsors/afrfuniverse)
 
 **Interface languages** · English · فارسی · Türkçe · Русский · العربية
 
