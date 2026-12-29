@@ -1,6 +1,6 @@
 # AFRF PeopleDesk Privacy Policy
 
-Effective December 14, 2026
+Effective December 29, 2026
 
 Publisher: Alireza Foroughifar
 
@@ -11,6 +11,10 @@ AFRF PeopleDesk is an offline Windows application for personnel administration. 
 ## Storage and sharing
 
 The app keeps the workspace on the device in an encrypted file. Workspace access is protected by a passphrase. Encrypted backup files are saved in a local backup folder or another location chosen by the operator. The publisher does not receive workspace data. The app has no cloud account, analytics, advertising, or automatic transfer of personnel data.
+
+To display the sign-in screen in your chosen language, PeopleDesk saves a language code on this PC outside the locked workspace. This preference contains no account or personnel details.
+
+Windows reminders are optional and off by default. When enabled, PeopleDesk uses local due dates to show a generic notification without names or record details. The Store edition sends the next 64 notification dates and generic text to the local Windows notification scheduler. These reminders can appear after closing the app. Turn them off, lock the workspace or open an archived year to clear the schedule. The portable edition shows reminders only while running with an unlocked workspace.
 
 For staff ID cards, you can select a photo and company logo. The QR code and barcode encode the employee number. Anyone with the card can read that number.
 

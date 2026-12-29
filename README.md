@@ -8,15 +8,44 @@ Manage personnel records, prepare payroll and print employment contracts on a Wi
 
 **Interface languages** · English · فارسی · Türkçe · Русский · العربية
 
-## PeopleDesk 0.7.0
+## PeopleDesk 0.9.0 · Reminders and sign-in
 
-Submitted to the Microsoft Store for review on December 14, 2026. The Store may still offer an earlier version. All screenshots below use fictional records.
+[Download the portable Windows x64 ZIP](https://github.com/afrfuniverse/afrf-peopledesk/releases/download/v0.9.0/AFRF-PeopleDesk-0.9.0-win-x64.zip) · [Release notes and SHA-256](https://github.com/afrfuniverse/afrf-peopledesk/releases/tag/v0.9.0)
+
+Extract the complete ZIP and run **AFRF.PeopleDesk.exe**. Back up your workspace before upgrading. The Store and portable editions may use separate local storage. Use the encrypted backup and restore controls to transfer a workspace. Microsoft Store rollout timing may differ.
+
+![PeopleDesk reminder center with fictional staff records](media/0.9.0/en-reminders.png)
+
+### Review this week's deadlines
+
+1. Set expiry dates on issued contracts or add documents to a personnel file.
+2. Open **Reminder center**. Choose an overdue, today, 1–7 day or 8–30 day card. Search by employee name, ID or document title.
+3. Double-click a record to review it. Choose **Renew document** to save a replacement and archive the previous record together.
+
+**Reminder options** can include birthdays and work holidays. Windows notifications are off by default. When you enable them, a generic alert groups deadlines without showing names or employee details. Documents and contracts have alerts 30 and 7 days before expiry and on the day. Birthdays and holidays have same-day alerts.
+
+- The Store edition schedules up to 64 upcoming dates. Reopen the current workspace periodically to refresh them. Locking the workspace or viewing an archived year clears the schedule.
+- Keep the portable app open with the workspace unlocked to receive Windows alerts.
+
+### Choose a language before signing in
+
+The sign-in screen remembers your selection on this PC. Select a language at the gate or sign in once to pick up a previous workspace preference. All examples below use fictional records.
+
+| Language | Sign-in | Reminder center |
+| --- | --- | --- |
+| English | [Sign-in](media/0.9.0/sign-in-en.png) | [Reminders](media/0.9.0/en-reminders.png) |
+| فارسی | [Sign-in](media/0.9.0/sign-in-fa.png) | [Reminders](media/0.9.0/fa-reminders.png) |
+| Türkçe | [Sign-in](media/0.9.0/sign-in-tr.png) | [Reminders](media/0.9.0/tr-reminders.png) |
+| Русский | [Sign-in](media/0.9.0/sign-in-ru.png) | [Reminders](media/0.9.0/ru-reminders.png) |
+| العربية | [Sign-in](media/0.9.0/sign-in-ar.png) | [Reminders](media/0.9.0/ar-reminders.png) |
+
+## Personnel and leave
 
 ![Overview with document deadlines, employees on leave, birthdays and workforce charts](media/0.7.0/overview.png)
 
 ### Track document renewals
 
-Open **Documents & alerts → Add document**, select an employee and enter the expiry date. Attach a PDF, JPEG or PNG of up to 4 MiB if you need a copy. When you renew a document, archive the previous record and add the replacement.
+Open **Documents & alerts → Add document**, select an employee and enter the expiry date. Attach a PDF, JPEG or PNG of up to 4 MiB if you need a copy. Use **Renew document** to archive the previous record when you save its replacement.
 
 The dashboard groups active employees’ documents by deadline. Select **Expired**, **Within 7 days**, **8–30 days** or **31–60 days** to open the corresponding list. Reminders appear when you open the dashboard.
 
@@ -71,7 +100,9 @@ Select an employee in **Personnel** to open either view.
 
 <div dir="rtl">
 
-پیپل‌دسک برای مدیریت آفلاین پرونده‌های پرسنلی، کارکرد، حقوق و قراردادها در ویندوز طراحی شده است. نسخهٔ **۰٫۷٫۰** برای بررسی به مایکروسافت ارسال شده و ممکن است استور هنوز نسخهٔ قبلی را ارائه کند.
+پیپل‌دسک برای مدیریت آفلاین پرونده‌های پرسنلی، کارکرد، حقوق و قراردادها در ویندوز طراحی شده است. در نسخهٔ **۰٫۹٫۰** می‌توانید پیش از ورود زبان را انتخاب کنید. برنامه این انتخاب را برای اجرای بعدی به خاطر می‌سپارد.
+
+- **[مرکز یادآوری](media/0.9.0/fa-reminders.png)** — موارد منقضی، امروز و ۳۰ روز آینده را جدا ببینید و مدرک را با حفظ سابقه تمدید کنید. برای تولدها، تعطیلات و اعلان اختیاری ویندوز، تنظیمات یادآوری را باز کنید. در نسخهٔ قابل‌حمل، برنامه باید باز و فضای کاری از حالت قفل خارج باشد.
 
 - **مدارک و یادآورها** — تاریخ انقضای قرارداد، گذرنامه، مجوز اقامت، مجوز کار یا بیمه را ثبت کنید. با باز کردن نمای کلی، مدارک منقضی و مواردی را که در ۶۰ روز آینده نیاز به تمدید دارند می‌بینید. به هر مدرک می‌توانید یک فایل PDF یا تصویر JPEG یا PNG تا ۴ مگابایت پیوست کنید.
 - **ماندهٔ مرخصی** — کارمند را انتخاب کنید و «تعیین سهمیه» را بزنید. مرخصی روزانه و ساعتی از سهمیه کم می‌شود و استعلاجی جداگانه ثبت می‌شود. هنگام بستن همان سال، انتقال ماندهٔ مثبت به سال بعد اختیاری است.
@@ -88,6 +119,8 @@ Select an employee in **Personnel** to open either view.
 ## Privacy and support
 
 Read the [Privacy Policy](PRIVACY.md). For app support, [open an issue](https://github.com/afrfuniverse/afrf-peopledesk/issues/new) in this repository using fictional or anonymized examples. Keep employee records, local workspaces, backups, passphrases and recovery codes out of public issues.
+
+[AFRF Universe](https://afrfuniverse.com/) · [YouTube](https://www.youtube.com/@afrfuniverse) · [Instagram](https://www.instagram.com/afrfuniverse/) · [TikTok](https://www.tiktok.com/@afrfuniverse)
 
 ## License
 
